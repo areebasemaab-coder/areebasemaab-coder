@@ -1,5 +1,5 @@
 # 💫 About Me:
-## About Me :<br><br>🔭 I’m currently working on Software Testing & Quality Assurance Projects  <br>👯 I’m looking to collaborate on Automation Testing and QA Projects  <br>🤝 I’m looking for help with Advanced Test Automation Frameworks  <br>🌱 I’m currently learning Selenium, API Testing, and CI/CD Testing  <br>💬 Ask me about Manual Testing, Bug Reporting, Test Cases, and QA Processes  <br>⚡ Fun fact: I enjoy finding bugs before users do 😄
+## About Me :<br><br>🔭 I’m currently working on Software Engineering, Software Development, and Software Testing & Quality Assurance Projects  <br>👯 I’m looking to collaborate on Software Development, Automation Testing, and QA Projects  <br>🤝 I’m looking for help with Advanced Test Automation Frameworks and Software Development Practices  <br>🌱 I’m currently learning Selenium, API Testing, CI/CD, and Full Stack Development  <br>💬 Ask me about Java, Software Development, Manual Testing, Automation Testing, Bug Reporting, Test Cases, and QA Processes <br>⚡Fun fact: I enjoy building software and finding bugs before users do 😄
 
 
 ## 🌐 Socials:
